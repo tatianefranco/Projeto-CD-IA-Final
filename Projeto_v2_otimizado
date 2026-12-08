@@ -1,0 +1,19 @@
+import pandas as pd
+
+# 🔹 Caminho do arquivo
+caminho_arquivo = r'C:\Users\tatia\OneDrive\Cursos e aprendizado\Graduação em Ciência de Dados\Módulo 8 - ago a dez 25\ProjetoCiênciasDadosII_Aplic-20252-1\bases\safra producao Cana de acucar 24 e 25.xlsx'
+
+# 🔹 Leitura do arquivo Excel
+df_cana = pd.read_excel(caminho_arquivo)
+
+# 🔹 Visualiza as primeiras linhas
+print("\n🔍 Primeiras linhas da base:")
+print(df_cana.head())
+
+# 🔹 Verifica os tipos de dados
+print("\n📦 Tipos de dados por coluna:")
+print(df_cana.dtypes)
+
+# 🔹 Estatísticas descritivas das colunas numéricas
+print("\n📊 Métricas estatísticas principais:")
+print(df_cana.describe())
